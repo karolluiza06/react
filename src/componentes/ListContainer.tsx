@@ -42,7 +42,7 @@ const ListContainer: React.FC = () => {
         ))}
       </div>
       
-      {/* Rodapé */}
+      {}
       <div className="mt-6 text-sm text-gray-600">
         Total: {subjects.length} matérias
       </div>

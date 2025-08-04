@@ -11,7 +11,7 @@ const ListItem: React.FC<ListItemProps> = ({ subject }) => {
   return (
     <div className="p-4">
       <div className="flex justify-between items-start">
-        {/* Nome da matéria e professor */}
+        {}
         <div>
           <h3 className="font-semibold text-lg text-gray-800">{subject.name}</h3>
           {subject.professor && (

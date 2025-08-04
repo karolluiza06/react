@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 
-// O componente Countdown exatamente como você forneceu, sem estilização adicional
 const Countdown: React.FC = () => {
   const [contador, setContador] = useState<number>(10);
   const [botaoDesativado, setBotaoDesativado] = useState<boolean>(false);

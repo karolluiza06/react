@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 
-// Garante que o TypeScript reconheça Math como o objeto global
 declare const Math: Math;
 
 const Random: React.FC = () => {
